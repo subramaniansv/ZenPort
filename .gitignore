@@ -1,0 +1,10 @@
+# make sure node_modules and build folders are ignored
+echo "node_modules/" >> .gitignore
+echo "dist/" >> .gitignore
+echo ".env" >> .gitignore
+
+# stage everything
+git add .
+
+# commit
+git commit -m "Initial commit"
